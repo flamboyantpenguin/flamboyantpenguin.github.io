@@ -1,9 +1,9 @@
 :root {
     --background-color: #181818;
     --secondary-background-color: #000;
-    --primary-color: #A255C9;
+    --primary-color: #a255c9;
     --secondary-color: #623df5;
-    --tertiary-color: #F7F1F8;
+    --tertiary-color: #f7f1f8;
     --font-color: whitesmoke;
     --yin-color: white;
     --yang-color: #000;
@@ -12,7 +12,7 @@
 }
 
 body {
-    background-image: url(../assets/electro.avif);
+    background-image: url(../assets/backgrounds/lightning.avif);
     background-size: cover;
     background-position: center center;
     min-height: 100dvh;

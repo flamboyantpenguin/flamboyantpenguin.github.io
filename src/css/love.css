@@ -1,6 +1,6 @@
 :root {
     --background-color: #181818;
-    --primary-color: #BEB9DB;
+    --primary-color: #beb9db;
     --secondary-color: #7c8ae4;
     --tertiary-color: #8283aa;
     --yin-color: white;
@@ -10,7 +10,7 @@
 }
 
 body {
-    background-image: url(../assets/snow.avif);
+    background-image: url(../assets/backgrounds/snow.avif);
     background-size: cover;
     background-position: center center;
     min-height: 100dvh;

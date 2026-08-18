@@ -1,16 +1,37 @@
+@font-face {
+    font-family: "Noto Sans JP";
+    src: url("../assets/fonts/NotoSansJP-VariableFont_wght.ttf")
+        format("truetype");
+}
+
+@font-face {
+    font-family: "Oldenburg";
+    src: url("../assets/fonts/Oldenburg-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Courier Prime";
+    src: url("../assets/fonts/CourierPrime-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "NotoColorBlob";
+    src: url("../assets/fonts/Noto-COLRv1.ttf") format("truetype");
+}
+
 * {
-    font-family: "Comfortaa", "Noto Sans JP";
+    font-family: "Oldenburg", "NotoColorBlob", "Noto Sans JP";
 }
 
 a {
     text-decoration: none;
     transition: color 0.3s;
     color: var(--primary-color);
-    font-family: "Courier Prime"
+    font-family: "Courier Prime";
 }
 
 a:hover {
-    color: var(--secondary-color)
+    color: var(--secondary-color);
 }
 
 .title_card {
@@ -31,9 +52,9 @@ a:hover {
     border-width: 2px;
     border-style: solid;
 
-    border-radius: 50px;
+    border-radius: 10px;
     background-color: var(--background);
-    border-color: var(--secondary-color)
+    border-color: var(--secondary-color);
 }
 
 .title_card.ready {
@@ -51,7 +72,7 @@ a:hover {
 .title {
     font-size: 1.5vw;
     color: var(--primary-color);
-    animation: opacity 1s ease-in-out
+    animation: opacity 1s ease-in-out;
 }
 
 .desc,
@@ -62,15 +83,15 @@ a:hover {
     margin-bottom: 20px;
     text-align: justify;
     color: var(--tertiary-color);
-    font-family: "Courier Prime"
+    font-family: "Courier Prime";
 }
 
 .y-scrollable {
-    overflow-y: scroll
+    overflow-y: scroll;
 }
 
 .caption {
-    color: var(--secondary-color)
+    color: var(--secondary-color);
 }
 
 .contact {
@@ -80,7 +101,7 @@ a:hover {
     margin-bottom: 20px;
     height: fit-content;
     color: var(--yin-color);
-    justify-content: space-around
+    justify-content: space-around;
 }
 
 .screen {
@@ -90,7 +111,7 @@ a:hover {
 }
 
 div::-webkit-scrollbar {
-    display: none
+    display: none;
 }
 
 .button,
@@ -101,29 +122,30 @@ div::-webkit-scrollbar {
     overflow-x: scroll;
     border-style: solid;
     margin-bottom: 20px;
-    border-radius: 100px;
+    border-radius: 20px;
     color: var(--yin-color);
     transition: background 0.3s;
     border-color: var(--tertiary-color);
-    font-family: 'Courier New', Courier, monospace;
+    font-family: "Courier New", Courier, monospace;
 
     display: flex;
     align-items: center;
-    justify-content: space-between
+    justify-content: space-between;
 }
 
-.button div, .big-button div {
-    font-family: 'Courier New', Courier, monospace;
+.button div,
+.big-button div {
+    font-family: "Courier New", Courier, monospace;
 }
 
 .big-button {
-    border-radius: 20px
+    border-radius: 10px;
 }
 
 .button:hover,
 .big-button:hover {
     background-color: var(--yang-color);
-    border-color: var(--secondary-color)
+    border-color: var(--secondary-color);
 }
 
 .button:active,
@@ -131,7 +153,7 @@ div::-webkit-scrollbar {
     transform: scale(0.95);
     color: var(--yang-color);
     background-color: white;
-    border-color: var(--primary-color)
+    border-color: var(--primary-color);
 }
 
 @keyframes example {
@@ -168,7 +190,7 @@ div::-webkit-scrollbar {
     font-size: large;
     width: fit-content;
     align-items: center;
-    justify-content: end
+    justify-content: end;
 }
 
 .profile {
@@ -186,7 +208,7 @@ div::-webkit-scrollbar {
     justify-content: end;
     transition: transform 0.6s;
     grid-template-columns: 1fr;
-    transform-style: preserve-3d
+    transform-style: preserve-3d;
 }
 
 .profile:hover .profile-inner {
@@ -203,9 +225,11 @@ div::-webkit-scrollbar {
     height: 100%;
     align-items: center;
 
+    color: var(--primary-color);
+
     justify-content: center;
     backface-visibility: hidden;
-    -webkit-backface-visibility: hidden
+    -webkit-backface-visibility: hidden;
 }
 
 .profile-front span,
@@ -213,11 +237,11 @@ div::-webkit-scrollbar {
     font-size: 10em;
     backface-visibility: hidden;
     color: var(--secondary-color);
-    -webkit-backface-visibility: hidden
+    -webkit-backface-visibility: hidden;
 }
 
 .profile-back {
-    transform: rotateY(180deg)
+    transform: rotateY(180deg);
 }
 
 .profile-front img,
@@ -229,7 +253,7 @@ div::-webkit-scrollbar {
     border-style: solid;
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
-    border-color: var(--secondary-color)
+    border-color: var(--secondary-color);
 }
 
 .popup {
@@ -256,7 +280,7 @@ div::-webkit-scrollbar {
     border-color: var(--secondary-color);
     background-color: var(--yang-color);
 
-    animation: opacity 1s ease-in-out
+    animation: opacity 1s ease-in-out;
 }
 
 .popup strong {
@@ -274,7 +298,22 @@ div::-webkit-scrollbar {
 .popup.show {
     visibility: visible;
     animation: fadeIn 1s;
-    -webkit-animation: fadeIn 1s
+    -webkit-animation: fadeIn 1s;
+}
+
+.icon-badge {
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    background-color: currentColor;
+    -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -960 960 960'><path d='M160-80q-33 0-56.5-23.5T80-160v-440q0-33 23.5-56.5T160-680h200v-120q0-33 23.5-56.5T440-880h80q33 0 56.5 23.5T600-800v120h200q33 0 56.5 23.5T880-600v440q0 33-23.5 56.5T800-80H160Zm0-80h640v-440H600q0 33-23.5 56.5T520-520h-80q-33 0-56.5-23.5T360-600H160v440Zm80-80h240v-18q0-17-9.5-31.5T444-312q-20-9-40.5-13.5T360-330q-23 0-43.5 4.5T276-312q-17 8-26.5 22.5T240-258v18Zm320-60h160v-60H560v60Zm-157.5-77.5Q420-395 420-420t-17.5-42.5Q385-480 360-480t-42.5 17.5Q300-445 300-420t17.5 42.5Q335-360 360-360t42.5-17.5ZM560-420h160v-60H560v60ZM440-600h80v-200h-80v200Zm40 220Z'/></svg>");
+    mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -960 960 960'><path d='M160-80q-33 0-56.5-23.5T80-160v-440q0-33 23.5-56.5T160-680h200v-120q0-33 23.5-56.5T440-880h80q33 0 56.5 23.5T600-800v120h200q33 0 56.5 23.5T880-600v440q0 33-23.5 56.5T800-80H160Zm0-80h640v-440H600q0 33-23.5 56.5T520-520h-80q-33 0-56.5-23.5T360-600H160v440Zm80-80h240v-18q0-17-9.5-31.5T444-312q-20-9-40.5-13.5T360-330q-23 0-43.5 4.5T276-312q-17 8-26.5 22.5T240-258v18Zm320-60h160v-60H560v60Zm-157.5-77.5Q420-395 420-420t-17.5-42.5Q385-480 360-480t-42.5 17.5Q300-445 300-420t17.5 42.5Q335-360 360-360t42.5-17.5ZM560-420h160v-60H560v60ZM440-600h80v-200h-80v200Zm40 220Z'/></svg>");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
 }
 
 @-webkit-keyframes fadeIn {
@@ -298,24 +337,23 @@ div::-webkit-scrollbar {
 }
 
 @media screen and (max-width: 800px) {
-
     .title_card {
         width: 90%;
         height: 95%;
-        border-radius: 30px;
-        flex-direction: column-reverse
+        border-radius: 10px;
+        flex-direction: column-reverse;
     }
 
     .title_left {
         flex: 1;
         height: 0%;
         width: 100%;
-        flex-grow: 1
+        flex-grow: 1;
     }
 
     .title {
         height: auto;
-        font-size: 100%
+        font-size: 100%;
     }
 
     .contact {
@@ -324,18 +362,18 @@ div::-webkit-scrollbar {
         margin-right: 0%;
         margin-bottom: 20px;
         align-items: center;
-        justify-content: space-between
+        justify-content: space-between;
     }
 
     .desc,
     .caption {
         height: auto;
         max-width: 100%;
-        margin-bottom: 20px
+        margin-bottom: 20px;
     }
 
     .title_left .screen {
-        width: 100%
+        width: 100%;
     }
 
     .title_right {
@@ -343,11 +381,10 @@ div::-webkit-scrollbar {
         display: flex;
         height: fit-content;
         align-items: flex-start;
-        justify-content: center
+        justify-content: center;
     }
 
     .big-button {
-        font-size: 100%
+        font-size: 100%;
     }
-
 }

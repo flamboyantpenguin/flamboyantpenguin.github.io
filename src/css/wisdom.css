@@ -1,9 +1,9 @@
 :root {
     --background-color: #181818;
     --secondary-background-color: #000;
-    --primary-color: #A6F44E;
-    --secondary-color: #E5F5D7;
-    --tertiary-color: #6AC083;
+    --primary-color: #a6f44e;
+    --secondary-color: #e5f5d7;
+    --tertiary-color: #6ac083;
     --font-color: whitesmoke;
     --yin-color: white;
     --yang-color: #000;
@@ -12,7 +12,7 @@
 }
 
 body {
-    background-image: url(../assets/life.avif);
+    background-image: url(../assets/backgrounds/life.avif);
     background-size: cover;
     background-position: center center;
     min-height: 100dvh;

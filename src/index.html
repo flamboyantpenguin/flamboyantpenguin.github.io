@@ -1,236 +1,358 @@
 <!doctype html>
 
 <html>
+    <head>
+        <title>flamboyantpenguin</title>
 
-<head>
-    <title>flamboyantpenguin</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <!-- Main CSS -->
+        <link rel="stylesheet" href="css/main.css" />
 
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="css/main.css">
+        <!-- Theme Script -->
+        <script src="scripts/resonance.js"></script>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+JP:wght@100..900&family=Oldenburg&display=swap"
-        rel="stylesheet">
+        <!-- Meta Tags -->
+        <meta charset="UTF-8" />
+        <meta name="author" content="flamboyantpenguin" />
+        <meta name="keywords" content="Portfolio, portal" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Developer, student and a curious individual. This site serves as a portal of my impact on this world"
+        />
+    </head>
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=chat,code,home,info,ink_pen,key_vertical,mail,music_note,school&display=block" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <body>
+        <div class="title_card" id="titleCardMain">
+            <div class="title_left">
+                <div class="title">
+                    <h1 id="title">ペンギン</h1>
+                </div>
 
-    <!-- Theme Script -->
-    <script src="scripts/resonance.js"></script>
+                <script defer>
+                    const texts = [
+                        "ペンギン",
+                        "flamboyantpenguin",
+                        "Penguin",
+                        "DAWN/ペンギン",
+                        "Adityan N A",
+                    ];
 
-    <!-- Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="author" content="flamboyantpenguin">
-    <meta name="keywords" content="Portfolio, portal">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Developer, student and a curious individual. This site serves as a portal of my impact on this world">
+                    let i = 0;
+                    const el = document.getElementById("title");
 
-</head>
+                    setInterval(() => {
+                        el.style.opacity = 0;
 
-<body>
+                        setTimeout(() => {
+                            i = (i + 1) % texts.length;
+                            //el.nodeValue = text[i]
+                            el.textContent = texts[i];
+                            el.style.opacity = 1;
+                        }, 500); // match this with CSS transition
+                    }, 3000); // every 3 seconds
+                </script>
 
-    <div class="title_card" id="titleCardMain">
+                <div
+                    class="caption"
+                    style="font-family: &quot;Courier Prime&quot;"
+                >
+                    Student, Developer and a Curious individual
+                </div>
 
-        <div class="title_left">
+                <div class="contact">
+                    <a id="emailButton">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"
+                            />
+                        </svg>
+                    </a>
 
-            <div class="title">
-                <h1 id="title">ペンギン</h1>
+                    <div class="popup" id="emailDialog">
+                        <strong>Email</strong>
+                        mail [at] flamboyantpenguin [dot] in
+                    </div>
+
+                    <a id="pgpButton">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M443.5-736.5Q467-760 500-760t56.5 23.5Q580-713 580-680t-23.5 56.5Q533-600 500-600t-56.5-23.5Q420-647 420-680t23.5-56.5ZM500 0 320-180l60-80-60-80 60-85v-47q-54-32-87-86.5T260-680q0-100 70-170t170-70q100 0 170 70t70 170q0 67-33 121.5T620-472v352L500 0ZM340-680q0 56 34 98.5t86 56.5v125l-41 58 61 82-55 71 75 75 40-40v-371q52-14 86-56.5t34-98.5q0-66-47-113t-113-47q-66 0-113 47t-47 113Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <div class="popup" id="pgpDialog">
+                        <strong>OpenPGP | keys.openpgp.org </strong>
+                        <a
+                            href="https://keys.openpgp.org/vks/v1/by-fingerprint/7C1DC2D9B3B5B5BC357F3D3225F121A7AD076475"
+                            >25F121A7AD076475</a
+                        ><br />
+                        <a
+                            href="https://keys.openpgp.org/vks/v1/by-fingerprint/52B1D0CDBBFA81394DB495D9D63EC529DEE48B41"
+                            >D63EC529DEE48B41</a
+                        >
+                    </div>
+
+                    <a id="chatButton">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M240-400h320v-80H240v80Zm0-120h480v-80H240v80Zm0-120h480v-80H240v80ZM80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <div class="popup" id="chatDialog">
+                        <strong>Chat | Matrix</strong>
+                        flamboyantpenguin:dawn.org.in
+                    </div>
+
+                    <a
+                        href="https://code.dawn.org.in/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M320-240 80-480l240-240 57 57-184 184 183 183-56 56Zm320 0-57-57 184-184-183-183 56-56 240 240-240 240Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <a
+                        href="https://github.com/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            width="24px"
+                            height="24px"
+                            viewBox="0 0 1024 1024"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.5 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z"
+                                transform="scale(64)"
+                                fill="currentColor"
+                            />
+                        </svg>
+                    </a>
+
+                    <a
+                        href="https://linkedin.com/in/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            height="24px"
+                            viewBox="0 0 72 72"
+                            width="24px"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <g fill="none" fill-rule="evenodd">
+                                <path
+                                    d="M36,72 L36,72 C55.882251,72 72,55.882251 72,36 L72,36 C72,16.117749 55.882251,-3.65231026e-15 36,0 L36,0 C16.117749,3.65231026e-15 -2.4348735e-15,16.117749 0,36 L0,36 C2.4348735e-15,55.882251 16.117749,72 36,72 Z"
+                                    fill="currentColor"
+                                />
+                                <path
+                                    d="M59,57 L49.959375,57 L49.959375,41.6017895 C49.959375,37.3800228 48.3552083,35.0207581 45.0136719,35.0207581 C41.3785156,35.0207581 39.4792969,37.4759395 39.4792969,41.6017895 L39.4792969,57 L30.7666667,57 L30.7666667,27.6666667 L39.4792969,27.6666667 L39.4792969,31.6178624 C39.4792969,31.6178624 42.0989583,26.7704897 48.3236979,26.7704897 C54.5455729,26.7704897 59,30.5699366 59,38.4279486 L59,57 Z M20.372526,23.8257036 C17.4048177,23.8257036 15,21.4020172 15,18.4128518 C15,15.4236864 17.4048177,13 20.372526,13 C23.3402344,13 25.7436198,15.4236864 25.7436198,18.4128518 C25.7436198,21.4020172 23.3402344,23.8257036 20.372526,23.8257036 Z M15.8736979,57 L24.958724,57 L24.958724,27.6666667 L15.8736979,27.6666667 L15.8736979,57 Z"
+                                    fill="var(--icon-bg, #fff)"
+                                />
+                            </g>
+                        </svg>
+                    </a>
+
+                    <a
+                        href="https://instagram.com/flamboyantpenguin_"
+                        target="_blank"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24px"
+                            height="24px"
+                            viewBox="0 0 24 24"
+                        >
+                            <rect
+                                width="24"
+                                height="24"
+                                rx="5.5"
+                                fill="currentColor"
+                            />
+                            <path
+                                fill="#FFF"
+                                d="M12 5.838c2.007 0 2.244.007 3.036.043.732.034 1.13.156 1.395.259.35.136.6.298.863.56.262.263.424.513.56.863.103.265.225.663.259 1.395.036.792.043 1.03.043 3.036s-.007 2.244-.043 3.036c-.034.732-.156 1.13-.259 1.395-.136.35-.298.6-.56.863-.263.262-.513.424-.863.56-.265.103-.663.225-1.395.259-.792.036-1.03.043-3.036.043s-2.244-.007-3.036-.043c-.732-.034-1.13-.156-1.395-.259-.35-.136-.6-.298-.863-.56-.262-.263-.424-.513-.56-.863-.103-.265-.225-.663-.259-1.395-.036-.792-.043-1.03-.043-3.036s.007-2.244.043-3.036c.034-.732.156-1.13.259-1.395.136-.35.298-.6.56-.863.263-.262.513-.424.863-.56.265-.103.663-.225 1.395-.259.792-.036 1.03-.043 3.036-.043zm0-1.676c-2.04 0-2.296.009-3.097.045-1.002.046-1.687.205-2.286.438a3.844 3.844 0 00-1.39.905 3.84 3.84 0 00-.905 1.39c-.233.599-.392 1.284-.438 2.286-.036.8-.045 1.057-.045 3.097s.009 2.297.045 3.097c.046 1.002.205 1.687.438 2.286.223.576.522 1.065.905 1.448.383.383.872.682 1.448.905.6.233 1.284.392 2.286.438.8.036 1.057.045 3.097.045s2.297-.009 3.097-.045c1.002-.046 1.687-.205 2.286-.438a4.01 4.01 0 002.353-2.353c.233-.6.392-1.284.438-2.286.036-.8.045-1.057.045-3.097s-.009-2.297-.045-3.097c-.046-1.002-.205-1.687-.438-2.286a3.855 3.855 0 00-.905-1.39 3.834 3.834 0 00-1.39-.905c-.599-.233-1.284-.392-2.286-.438-.8-.036-1.057-.045-3.097-.045zM12 8.7a3.3 3.3 0 100 6.6 3.3 3.3 0 000-6.6zm0 4.923a1.623 1.623 0 110-3.246 1.623 1.623 0 010 3.246zm3.435-5.206a.77.77 0 100-1.54.77.77 0 000 1.54z"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="y-scrollable">
+                    <div class="desc">
+                        Undergraduate engineering student from Kerala, India.
+                        Tech and Philosophy is what I usually talk over a cup of
+                        tea though one wishes to resonate with all aspects of
+                        this universe.
+                        <br /><br />
+                        One happens to chance upon some problems and my
+                        experiments, views and solutions about them can be found
+                        on this here. This
+                        <a href="https://blog.flamboyantpenguin.in">site</a>
+                        hosts detailed writings of my experiences
+                    </div>
+
+                    <div class="screen">
+                        <a href="projects.html">
+                            <div class="button">
+                                <div>Projects</div>
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="24px"
+                                        viewBox="0 -960 960 960"
+                                        width="24px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M320-240 80-480l240-240 57 57-184 184 183 183-56 56Zm320 0-57-57 184-184-183-183 56-56 240 240-240 240Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="career.html">
+                            <div class="button">
+                                <div>Career</div>
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="24px"
+                                        viewBox="0 -960 960 960"
+                                        width="24px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Zm0-241Zm0 90Zm0 0Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="blog.html">
+                            <div class="button">
+                                <div>Blog</div>
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="24px"
+                                        viewBox="0 -960 960 960"
+                                        width="24px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="m490-527 37 37 217-217-37-37-217 217ZM200-200h37l233-233-37-37-233 233v37Zm355-205L405-555l167-167-29-29-219 219-56-56 218-219q24-24 56.5-24t56.5 24l29 29 50-50q12-12 28.5-12t28.5 12l93 93q12 12 12 28.5T828-678L555-405ZM270-120H120v-150l285-285 150 150-285 285Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="music.html">
+                            <div class="button">
+                                <div>Music</div>
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="24px"
+                                        viewBox="0 -960 960 960"
+                                        width="24px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M127-167q-47-47-47-113t47-113q47-47 113-47 23 0 42.5 5.5T320-418v-342l480-80v480q0 66-47 113t-113 47q-66 0-113-47t-47-113q0-66 47-113t113-47q23 0 42.5 5.5T720-498v-165l-320 63v320q0 66-47 113t-113 47q-66 0-113-47Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="about.html">
+                            <div class="button">
+                                <div>About</div>
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="24px"
+                                        viewBox="0 -960 960 960"
+                                        width="24px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M440-280h80v-240h-80v240Zm68.5-331.5Q520-623 520-640t-11.5-28.5Q497-680 480-680t-28.5 11.5Q440-657 440-640t11.5 28.5Q463-600 480-600t28.5-11.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
             </div>
 
-            <script defer>
-                const texts = [
-                    "ペンギン",
-                    "flamboyantpenguin",
-                    "Penguin",
-                    "DAWN/ペンギン",
-                    "Adityan N A"
-                ];
-
-                let i = 0;
-                const el = document.getElementById("title");
-
-                setInterval(() => {
-                    el.style.opacity = 0;
-
-                    setTimeout(() => {
-                        i = (i + 1) % texts.length;
-                        //el.nodeValue = text[i]
-                        el.textContent = texts[i];
-                        el.style.opacity = 1;
-                    }, 500); // match this with CSS transition
-                }, 3000); // every 3 seconds
-            </script>
-
-            <div class="caption" style="font-family: 'Courier Prime';">
-                Student, Developer and a Curious individual
-            </div>
-
-            <div class="contact">
-
-                <a id="emailButton">
-                    <span class="material-symbols-outlined">
-                        mail
-                    </span>
-                </a>
-
-                <div class="popup" id="emailDialog">
-                    <strong>Email</strong>
-                    mail [at] flamboyantpenguin [dot] in
-                </div>
-
-                <a id="pgpButton">
-                    <span class="material-symbols-outlined">
-                        key_vertical
-                    </span>
-                </a>
-
-                <div class="popup" id="pgpDialog">
-                    <strong>OpenPGP | keys.openpgp.org </strong>
-                    <a href = "https://keys.openpgp.org/vks/v1/by-fingerprint/7C1DC2D9B3B5B5BC357F3D3225F121A7AD076475">25F121A7AD076475</a><br>
-                    <a href = "https://keys.openpgp.org/vks/v1/by-fingerprint/52B1D0CDBBFA81394DB495D9D63EC529DEE48B41">D63EC529DEE48B41</a>
-                </div>
-
-                <a id="chatButton">
-                    <span class="material-symbols-outlined">
-                        chat
-                    </span>
-                </a>
-
-                <div class="popup" id="chatDialog">
-                    <strong>Chat | Matrix<br><br></strong>
-                    flamboyantpenguin:dawn.org.in
-                </div>
-
-                <a href="https://code.dawn.org.in/flamboyantpenguin" target="_blank">
-                    <span class="material-symbols-outlined">
-                        code
-                    </span>
-                </a>
-
-                <a href="https://github.com/flamboyantpenguin" target="_blank">
-                    <span>
-                        <i class="fa fa-github" style="font-size:25px;"></i>
-                    </span>
-                </a>
-
-                <a href="https://linkedin.com/in/flamboyantpenguin" target="_blank">
-                    <span>
-                        <i class="fa fa-linkedin" style="font-size:25px;"></i>
-                    </span>
-                </a>
-
-                <a href="https://instagram.com/flamboyantpenguin_" target="_blank">
-                    <span>
-                        <i class="fa fa-instagram" style="font-size:25px;"></i>
-                    </span>
-                </a>
-
-            </div>
-
-            <div class="y-scrollable">
-
-                <div class="desc">
-                    Undergraduate engineering student from Kerala, India.
-                    Tech and Philosophy is what I usually talk over a cup of tea though one wishes to resonate with
-                    anything interesting
-                    I happen to chance upon some problems and my experiments, views and solutions about them can be
-                    found on
-                    this page. My <a href="https://blog.flamboyantpenguin.in">blog</a> hosts detailed writings of my
-                    experiences
-                </div>
-
-                <div class="screen">
-
-                    <a href="projects.html">
-                        <div class="button">
-                            <div>Projects</div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    code
-                                </span>
-                            </div>
+            <div class="title_right">
+                <div class="profile">
+                    <div class="profile-inner">
+                        <div class="profile-front">
+                            <img
+                                src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif"
+                            />
                         </div>
-                    </a>
-
-                    <a href="career.html">
-                        <div class="button">
-                            <div>Career</div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    school
-                                </span>
-                            </div>
+                        <div class="profile-back">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                height="256px"
+                                viewBox="0 -960 960 960"
+                                width="256px"
+                                fill="currentColor"
+                            >
+                                <path
+                                    d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"
+                                />
+                            </svg>
                         </div>
-                    </a>
-
-                    <a href="blog.html">
-                        <div class="button">
-                            <div>Blog</div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    ink_pen
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="music.html">
-                        <div class="button">
-                            <div>Music</div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    music_note
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="about.html">
-                        <div class="button">
-                            <div>About</div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    info
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-
+                    </div>
                 </div>
             </div>
-
         </div>
 
-        <div class="title_right">
-            <div class="profile">
-                <div class="profile-inner">
-                    <div class="profile-front">
-                        <img src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif">
-                    </div>
-                    <div class="profile-back">
-                        <span class="material-symbols-outlined">
-                            home
-                        </span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-    <script src="scripts/dialogs.js"></script>
-    <script src="scripts/loadingScreen.js"></script>
-    <script defer src="scripts/chromeTheme.js"></script>
-
-</body>
-
+        <script src="scripts/dialogs.js"></script>
+        <script src="scripts/loadingScreen.js"></script>
+        <script defer src="scripts/chromeTheme.js"></script>
+    </body>
 </html>

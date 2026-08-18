@@ -1,9 +1,9 @@
 :root {
     --background-color: #181818;
     --secondary-background-color: #000;
-    --primary-color: #43E0EA;
-    --secondary-color: #B2D8F1;
-    --tertiary-color: #39AEB3;
+    --primary-color: #43e0ea;
+    --secondary-color: #b2d8f1;
+    --tertiary-color: #39aeb3;
     --yin-color: white;
     --yang-color: #000;
 
@@ -11,7 +11,7 @@
 }
 
 body {
-    background-image: url(../assets/sea.avif);
+    background-image: url(../assets/backgrounds/sea.avif);
     background-size: cover;
     background-position: center center;
     min-height: 100dvh;
