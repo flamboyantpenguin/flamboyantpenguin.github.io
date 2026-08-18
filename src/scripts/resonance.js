@@ -51,55 +51,55 @@ let head = document.getElementsByTagName("HEAD")[0];
 if (date.getDate() == "1" && date.getMonth() == "0") {
   link.rel = "stylesheet";
   link.type = "text/css";
-  link.href = "css/newyear.css";
+  link.href = "/css/newyear.css";
 } else if (
   getMoonPhase(date.getFullYear(), date.getMonth(), date.getDate()) == 4 &&
   date.getHours() > 21
 ) {
   link.rel = "stylesheet";
   link.type = "text/css";
-  link.href = "css/moon.css";
+  link.href = "/css/moon.css";
 } else {
   switch (date.getDay()) {
     case 0:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/freedom.css";
+      link.href = "/css/freedom.css";
       break;
     case 1:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/contract.css";
+      link.href = "/css/contract.css";
       break;
     case 2:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/eternity.css";
+      link.href = "/css/eternity.css";
       break;
     case 3:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/wisdom.css";
+      link.href = "/css/wisdom.css";
       break;
     case 4:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/justice.css";
+      link.href = "/css/justice.css";
       break;
     case 5:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/war.css";
+      link.href = "/css/war.css";
       break;
     case 6:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/love.css";
+      link.href = "/css/love.css";
       break;
     default:
       link.rel = "stylesheet";
       link.type = "text/css";
-      link.href = "css/default.css";
+      link.href = "/css/default.css";
   }
 }
 head.appendChild(link);
