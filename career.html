@@ -1,241 +1,290 @@
 <!doctype html>
 
 <html>
+    <head>
+        <title>Career de flamboyantpenguin</title>
 
-<head>
-    <title>Career de flamboyantpenguin</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <!-- Main CSS -->
+        <link rel="stylesheet" href="css/main.css" />
 
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="css/main.css">
+        <!-- Theme Script -->
+        <script src="scripts/resonance.js"></script>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+JP:wght@100..900&family=Oldenburg&display=swap"
-        rel="stylesheet">
+        <!-- Meta Tags -->
+        <meta charset="UTF-8" />
+        <meta name="author" content="flamboyantpenguin" />
+        <meta
+            name="keywords"
+            content="Portfolio, portal, career, achievements, academics"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Developer, student and a curious individual. This site serves as a portal of my impact"
+        />
+    </head>
 
-    <!-- Material and Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=badge,code,experiment,home,info,ink_pen,music_note,school&display=block" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-    <!-- Theme Script -->
-    <script src="scripts/resonance.js"></script>
-
-    <!-- Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="author" content="flamboyantpenguin">
-    <meta name="keywords" content="Portfolio, portal, career, achievements, academics">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Developer, student and a curious individual. This site serves as a portal of my impact">
-
-</head>
-
-<body>
-
-    <div class="title_card" id="titleCardMain">
-
-        <div class="title_left">
-
-            <div class="title">
-                <h1 id="title">ペンギン</h1>
-            </div>
-
-            <script defer>
-                const texts = [
-                    "Career",
-                    "Achievements",
-                    "Academics"
-                ];
-
-                let i = 0;
-                const el = document.getElementById("title");
-
-                setInterval(() => {
-                    el.style.opacity = 0;
-
-                    setTimeout(() => {
-                        i = (i + 1) % texts.length;
-                        //el.nodeValue = text[i]
-                        el.textContent = texts[i];
-                        el.style.opacity = 1;
-                    }, 500); // match this with CSS transition
-                }, 3000); // every 3 seconds
-            </script>
-
-            <div class="caption" style="font-family: 'Courier Prime';">
-                Developer, Engineer and Student
-            </div>
-
-            <div class="contact">
-
-                <a href="index.html">
-                    <span class="material-symbols-outlined">
-                        home
-                    </span>
-                </a>
-
-                <a href="projects.html">
-                    <span class="material-symbols-outlined">
-                        experiment
-                    </span>
-                </a>
-
-                <a href="blog.html">
-                    <span class="material-symbols-outlined">
-                        ink_pen
-                    </span>
-                </a>
-
-                <a href="music.html">
-                    <span class="material-symbols-outlined">
-                        music_note
-                    </span>
-                </a>
-
-                <a href="https://code.dawn.org.in/flamboyantpenguin" target="_blank">
-                    <span class="material-symbols-outlined">
-                        code
-                    </span>
-                </a>
-
-                <a href="https://github.com/flamboyantpenguin" target="_blank">
-                    <span>
-                        <i class="fa fa-github" style="font-size:25px;"></i>
-                    </span>
-                </a>
-
-                <a href="about.html">
-                    <span class="material-symbols-outlined">
-                        info
-                    </span>
-                </a>
-
-            </div>
-
-            <div class="y-scrollable">
-
-                <div class="desc">
-                    Academics
+    <body>
+        <div class="title_card" id="titleCardMain">
+            <div class="title_left">
+                <div class="title">
+                    <h1 id="title">ペンギン</h1>
                 </div>
 
-                <div class="screen">
+                <script defer>
+                    const texts = ["Career", "Achievements", "Academics"];
 
-                    <div class="big-button">
-                        <div>B. Tech AI & DS</div>
-                        <div>
-                            <span class="material-symbols-outlined">
-                                school
-                            </span>
+                    let i = 0;
+                    const el = document.getElementById("title");
+
+                    setInterval(() => {
+                        el.style.opacity = 0;
+
+                        setTimeout(() => {
+                            i = (i + 1) % texts.length;
+                            //el.nodeValue = text[i]
+                            el.textContent = texts[i];
+                            el.style.opacity = 1;
+                        }, 500); // match this with CSS transition
+                    }, 3000); // every 3 seconds
+                </script>
+
+                <div
+                    class="caption"
+                    style="font-family: &quot;Courier Prime&quot;"
+                >
+                    Developer, Engineer and Student
+                </div>
+
+                <div class="contact">
+                    <a href="index.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <a href="projects.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M200-120q-51 0-72.5-45.5T138-250l222-270v-240h-40q-17 0-28.5-11.5T280-800q0-17 11.5-28.5T320-840h320q17 0 28.5 11.5T680-800q0 17-11.5 28.5T640-760h-40v240l222 270q32 39 10.5 84.5T760-120H200Zm80-120h400L544-400H416L280-240Zm-80 40h560L520-492v-268h-80v268L200-200Zm280-280Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <a href="blog.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="m490-527 37 37 217-217-37-37-217 217ZM200-200h37l233-233-37-37-233 233v37Zm355-205L405-555l167-167-29-29-219 219-56-56 218-219q24-24 56.5-24t56.5 24l29 29 50-50q12-12 28.5-12t28.5 12l93 93q12 12 12 28.5T828-678L555-405ZM270-120H120v-150l285-285 150 150-285 285Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <a href="music.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M127-167q-47-47-47-113t47-113q47-47 113-47 23 0 42.5 5.5T320-418v-342l480-80v480q0 66-47 113t-113 47q-66 0-113-47t-47-113q0-66 47-113t113-47q23 0 42.5 5.5T720-498v-165l-320 63v320q0 66-47 113t-113 47q-66 0-113-47Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <a
+                        href="https://code.dawn.org.in/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M320-240 80-480l240-240 57 57-184 184 183 183-56 56Zm320 0-57-57 184-184-183-183 56-56 240 240-240 240Z"
+                            />
+                        </svg>
+                    </a>
+
+                    <a
+                        href="https://github.com/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            width="24px"
+                            height="24px"
+                            viewBox="0 0 1024 1024"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.5 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z"
+                                transform="scale(64)"
+                                fill="currentColor"
+                            />
+                        </svg>
+                    </a>
+
+                    <a href="about.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M440-280h80v-240h-80v240Zm68.5-331.5Q520-623 520-640t-11.5-28.5Q497-680 480-680t-28.5 11.5Q440-657 440-640t11.5 28.5Q463-600 480-600t28.5-11.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"
+                            />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="y-scrollable">
+                    <div class="desc">Academics</div>
+
+                    <div class="screen">
+                        <div class="big-button">
+                            <div>B. Tech AI & DS</div>
+                            <div>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    height="24px"
+                                    viewBox="0 -960 960 960"
+                                    width="24px"
+                                    fill="currentColor"
+                                >
+                                    <path
+                                        d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Zm0-241Zm0 90Zm0 0Z"
+                                    />
+                                </svg>
+                            </div>
                         </div>
+
+                        <div class="desc">Certifications</div>
+
+                        <a
+                            href="https://www.credly.com/badges/e1d07d79-77d6-4b3c-ab77-a1ecb6a8527b/public_url"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    RHCSA<br /><br />
+                                    Red Hat Certified System Administrator
+                                </div>
+                                <div>
+                                    <span class="icon-badge"></span>
+                                </div>
+                            </div>
+                        </a>
+                        <a
+                            href="https://www.credly.com/badges/888dacd9-0951-48aa-b44e-06c7d6168579/public_url"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    MTA 98-366<br /><br />
+                                    Microsoft Certified Technology Associate
+                                    98-366: Netwoking Fundamentals
+                                </div>
+                                <div>
+                                    <span class="icon-badge"></span>
+                                </div>
+                            </div>
+                        </a>
+                        <a
+                            href="https://www.credly.com/badges/4ef3e56d-229f-4243-98bf-37bff9d7ca8f/public_url"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    CCST Cybersecurity<br /><br />
+                                    Cisco Certified Support Technician
+                                    (Cybersecurity)
+                                </div>
+                                <div>
+                                    <span class="icon-badge"></span>
+                                </div>
+                            </div>
+                        </a>
+                        <a
+                            href="https://www.credly.com/badges/c435e7dd-f842-499a-9922-b290893b1019/public_url"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    AZ-900<br /><br />
+                                    Microsoft Azure Fundamentals
+                                </div>
+                                <div>
+                                    <span class="icon-badge"></span>
+                                </div>
+                            </div>
+                        </a>
+                        <a
+                            href="https://www.credly.com/badges/a5ce425b-2d83-44da-9f83-f9ec9b139225/public_url"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    AI-900<br /><br />
+                                    Microsoft Azure AI Fundamentals
+                                </div>
+                                <div>
+                                    <span class="icon-badge"></span>
+                                </div>
+                            </div>
+                        </a>
                     </div>
-
-                    <div class="desc">
-                        Certifications
-                    </div>
-
-                    <a href="https://www.credly.com/badges/e1d07d79-77d6-4b3c-ab77-a1ecb6a8527b/public_url"
-                        target="_blank">
-                        <div class="big-button">
-                            <div>
-                                RHCSA<br><br>
-                                Red Hat Certified System Administrator
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    badge
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://www.credly.com/badges/888dacd9-0951-48aa-b44e-06c7d6168579/public_url"
-                        target="_blank">
-                        <div class="big-button">
-                            <div>
-                                MTA 98-366<br><br>
-                                Microsoft Certified Technology Associate 98-366: Netwoking Fundamentals
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    badge
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://www.credly.com/badges/4ef3e56d-229f-4243-98bf-37bff9d7ca8f/public_url"
-                        target="_blank">
-                        <div class="big-button">
-                            <div>
-                                CCST Cybersecurity<br><br>
-                                Cisco Certified Support Technician (Cybersecurity)
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    badge
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://www.credly.com/badges/c435e7dd-f842-499a-9922-b290893b1019/public_url"
-                        target="_blank">
-                        <div class="big-button">
-                            <div>
-                                AZ-900<br><br>
-                                Microsoft Azure Fundamentals
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    badge
-                                </span>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://www.credly.com/badges/a5ce425b-2d83-44da-9f83-f9ec9b139225/public_url"
-                        target="_blank">
-                        <div class="big-button">
-                            <div>
-                                AI-900<br><br>
-                                Microsoft Azure AI Fundamentals
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    badge
-                                </span>
-                            </div>
-                        </div>
-                    </a>
                 </div>
             </div>
 
-
-
+            <div class="title_right">
+                <div class="profile">
+                    <div class="profile-inner">
+                        <div class="profile-front">
+                            <span class="icon-badge"></span>
+                        </div>
+                        <div class="profile-back">
+                            <img
+                                src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <div class="title_right">
-            <div class="profile">
-                <div class="profile-inner">
-                    <div class="profile-front">
-                        <span class="material-symbols-outlined">
-                            school
-                        </span>
-                    </div>
-                    <div class="profile-back">
-                        <img src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif">
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-    <script src="scripts/loadingScreen.js"></script>
-    <script defer src="scripts/chromeTheme.js"></script>
-
-</body>
-
+        <script src="scripts/loadingScreen.js"></script>
+        <script defer src="scripts/chromeTheme.js"></script>
+    </body>
 </html>

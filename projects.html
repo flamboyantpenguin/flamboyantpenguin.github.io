@@ -1,264 +1,488 @@
 <!doctype html>
 
 <html>
+    <head>
+        <title>Projects de flamboyantpenguin</title>
 
-<head>
-    <title>Projects de flamboyantpenguin</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <!-- Main CSS -->
+        <link rel="stylesheet" href="css/main.css" />
 
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="css/main.css">
+        <!-- Theme Script -->
+        <script src="scripts/resonance.js"></script>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+JP:wght@100..900&family=Oldenburg&display=swap"
-        rel="stylesheet">
+        <!-- Meta Tags -->
+        <meta charset="UTF-8" />
+        <meta name="author" content="flamboyantpenguin" />
+        <meta
+            name="keywords"
+            content="Portfolio, portal, projects, experiments"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Projects and experiments by flamboyantpenguin"
+        />
+    </head>
 
-    <!-- Material and Font Awesome Icons -->
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=android,code,deployed_code,download,experiment,home,info,ink_pen,music_note,network_ping,raven,school,shuffle&display=block" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <body>
+        <div class="title_card" id="titleCardMain">
+            <div class="title_left">
+                <div class="title">
+                    <h1 id="title">ペンギン</h1>
+                </div>
 
-    <!-- Theme Script -->
-    <script src="scripts/resonance.js"></script>
+                <script defer>
+                    const texts = ["Projects", "Experiments"];
 
-    <!-- Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="author" content="flamboyantpenguin">
-    <meta name="keywords" content="Portfolio, portal, projects, experiments">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects and experiments by flamboyantpenguin">
+                    let i = 0;
+                    const el = document.getElementById("title");
 
-</head>
+                    setInterval(() => {
+                        el.style.opacity = 0;
 
-<body>
+                        setTimeout(() => {
+                            i = (i + 1) % texts.length;
+                            //el.nodeValue = text[i]
+                            el.textContent = texts[i];
+                            el.style.opacity = 1;
+                        }, 500); // match this with CSS transition
+                    }, 3000); // every 3 seconds
+                </script>
 
-    <div class="title_card" id="titleCardMain">
+                <div
+                    class="caption"
+                    style="font-family: &quot;Courier Prime&quot;"
+                >
+                    You can find my projects and experiments here
+                </div>
 
-        <div class="title_left">
-
-            <div class="title">
-                <h1 id="title">ペンギン</h1>
-            </div>
-
-            <script defer>
-                const texts = [
-                    "Projects",
-                    "Experiments"
-                ];
-
-                let i = 0;
-                const el = document.getElementById("title");
-
-                setInterval(() => {
-                    el.style.opacity = 0;
-
-                    setTimeout(() => {
-                        i = (i + 1) % texts.length;
-                        //el.nodeValue = text[i]
-                        el.textContent = texts[i];
-                        el.style.opacity = 1;
-                    }, 500); // match this with CSS transition
-                }, 3000); // every 3 seconds
-            </script>
-
-            <div class="caption" style="font-family: 'Courier Prime';">
-                You can find my projects and experiments here
-            </div>
-
-            <div class="contact">
-
-                <a href="index.html">
-                    <span class="material-symbols-outlined">
-                        home
-                    </span>
-                </a>
-
-                <a href="career.html">
-                    <span class="material-symbols-outlined">
-                        school
-                    </span>
-                </a>
-
-                <a href="blog.html">
-                    <span class="material-symbols-outlined">
-                        ink_pen
-                    </span>
-                </a>
-
-                <a href="music.html">
-                    <span class="material-symbols-outlined">
-                        music_note
-                    </span>
-                </a>
-
-                <a href="https://code.dawn.org.in/flamboyantpenguin" target="_blank">
-                    <span class="material-symbols-outlined">
-                        code
-                    </span>
-                </a>
-
-                <a href="https://github.com/flamboyantpenguin" target="_blank">
-                    <span>
-                        <i class="fa fa-github" style="font-size:25px;"></i>
-                    </span>
-                </a>
-
-                <a href="about.html">
-                    <span class="material-symbols-outlined">
-                        info
-                    </span>
-                </a>
-
-            </div>
-
-            <div class="y-scrollable">
-
-                <div class="screen">
-
-                    <a href="https://code.dawn.org.in/dawn/nephrite" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                Nephrite<br><br>
-                                A simple encryption software
-                            </div>
-                            <div>
-                                <img src="https://cdn.dawn.org.in/projects/nephrite/logo.svg" width="100px">
-                            </div>
-                        </div>
+                <div class="contact">
+                    <a href="index.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"
+                            />
+                        </svg>
                     </a>
 
-                    <a href="https://projects.dawn.org.in/wikilynx/" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                wikiLYNX<br><br>
-                                A simple Qt C++ app to play wikipedia speedruns the right way
-                            </div>
-                            <div>
-                                <img src="https://cdn.dawn.org.in/projects/wikilynx/logo.svg" width="100px">
-                            </div>
-                        </div>
+                    <a href="career.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Zm0-241Zm0 90Zm0 0Z"
+                            />
+                        </svg>
                     </a>
 
-                    <a href="https://github.com/flamboyantpenguin/easysftp" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                easysftp<br><br>
-                                A Python cli client to download files via <br>sftp
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    download
-                                </span>
-                            </div>
-                        </div>
+                    <a href="blog.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="m490-527 37 37 217-217-37-37-217 217ZM200-200h37l233-233-37-37-233 233v37Zm355-205L405-555l167-167-29-29-219 219-56-56 218-219q24-24 56.5-24t56.5 24l29 29 50-50q12-12 28.5-12t28.5 12l93 93q12 12 12 28.5T828-678L555-405ZM270-120H120v-150l285-285 150 150-285 285Z"
+                            />
+                        </svg>
                     </a>
 
-                    <a href="https://code.dawn.org.in/flamboyantpenguin/ygetg" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                ygetG<br><br>
-                                yt-dlp Slint on Rust wrapper plus bash script
-                            </div>
-                            <div>
-                                <img src="https://cdn.dawn.org.in/projects/ygetg/logo.svg" width="100px">
-                            </div>
-                        </div>
+                    <a href="music.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M127-167q-47-47-47-113t47-113q47-47 113-47 23 0 42.5 5.5T320-418v-342l480-80v480q0 66-47 113t-113 47q-66 0-113-47t-47-113q0-66 47-113t113-47q23 0 42.5 5.5T720-498v-165l-320 63v320q0 66-47 113t-113 47q-66 0-113-47Z"
+                            />
+                        </svg>
                     </a>
 
-                    <a href="https://code.dawn.org.in/flamboyantpenguin/hyprdot" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                hyprdot<br><br>
-                                My take on Hyprland rice
-                            </div>
-
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    raven
-                                </span>
-                            </div>
-                        </div>
+                    <a
+                        href="https://code.dawn.org.in/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M320-240 80-480l240-240 57 57-184 184 183 183-56 56Zm320 0-57-57 184-184-183-183 56-56 240 240-240 240Z"
+                            />
+                        </svg>
                     </a>
 
-                    <a href="https://code.dawn.org.in/flamboyantpenguin/omadac-docker" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                omadac-docker<br><br>
-                                Container deployment for omada controller software
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    deployed_code
-                                </span>
-                            </div>
-                        </div>
+                    <a
+                        href="https://github.com/flamboyantpenguin"
+                        target="_blank"
+                    >
+                        <svg
+                            width="24px"
+                            height="24px"
+                            viewBox="0 0 1024 1024"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                fill-rule="evenodd"
+                                clip-rule="evenodd"
+                                d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.5 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z"
+                                transform="scale(64)"
+                                fill="currentColor"
+                            />
+                        </svg>
                     </a>
 
-                    <a href="https://github.com/flamboyantpenguin/socketexperiment0" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                sockerexperiment0<br><br>
-                                Experiments on Simple Java Sockets on Android
-                            </div>
-
-                            <div style="display: flex; flex-direction: row;">
-                                <span class="material-symbols-outlined">
-                                    android
-                                </span>
-                                <span class="material-symbols-outlined">
-                                    network_ping
-                                </span>
-                            </div>
-                        </div>
+                    <a href="about.html">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24px"
+                            viewBox="0 -960 960 960"
+                            width="24px"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M440-280h80v-240h-80v240Zm68.5-331.5Q520-623 520-640t-11.5-28.5Q497-680 480-680t-28.5 11.5Q440-657 440-640t11.5 28.5Q463-600 480-600t28.5-11.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"
+                            />
+                        </svg>
                     </a>
+                </div>
 
-                    <a href="https://github.com/flamboyantpenguin/shuffler" target="_blank">
-                        <div class="big-button">
-                            <div>
-                                shuffler<br><br>
-                                My experiments on random string shuffling
+                <div class="y-scrollable">
+                    <div class="screen">
+                        <a
+                            href="https://github.com/flamboyantpenguin/puppet"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    Puppet<br /><br />
+                                    A simple client to receive commands and do
+                                    them from UDP broadcasts
+                                </div>
+                                <div>
+                                    <img
+                                        src="./assets/projects/puppet.svg"
+                                        width="100px"
+                                    />
+                                </div>
                             </div>
-                            
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    shuffle
-                                </span>
-                            </div>
-                        </div>
-                    </a>
+                        </a>
 
+                        <a
+                            href="https://github.com/flamboyantpenguin/helm"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    Helm<br /><br />
+                                    Collection of gamepad controllers for
+                                    websocket clients
+                                </div>
+                                <div>
+                                    <img
+                                        src="./assets/projects/helm.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://github.com/flamboyantpenguin/captain"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    Captain<br /><br />
+                                    Collection of control logic for motor driven
+                                    vehicles on Arduino with modularity on mind
+                                </div>
+                                <div>
+                                    <img
+                                        src="./assets/projects/captain.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://code.dawn.org.in/dawn/server-pages"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    server-pages<br /><br />
+                                    Yes, you can deploy static web pages as
+                                    native linux packages and they are helpful
+                                    for nginx server pages
+                                </div>
+                                <div>
+                                    <img
+                                        src="./assets/projects/noto_blob_smile.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://code.dawn.org.in/dawn/nephrite"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    Nephrite<br /><br />
+                                    A simple encryption software
+                                </div>
+                                <div>
+                                    <img
+                                        src="https://cdn.dawn.org.in/projects/nephrite/logo.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://projects.dawn.org.in/wikilynx/"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    wikiLYNX<br /><br />
+                                    A simple Qt C++ app to play wikipedia
+                                    speedruns the right way
+                                </div>
+                                <div>
+                                    <img
+                                        src="https://cdn.dawn.org.in/projects/wikilynx/logo.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://github.com/flamboyantpenguin/easysftp"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    easysftp<br /><br />
+                                    A Python cli client to download files via
+                                    <br />sftp
+                                </div>
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M480-80q-139-35-229.5-159.5T160-516v-244l320-120 320 120v244q0 152-90.5 276.5T480-80Zm0-84q97-30 162-118.5T718-480H480v-315l-240 90v207q0 7 2 18h238v316Z"
+                                        />
+                                    </svg>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://code.dawn.org.in/flamboyantpenguin/ygetg"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    ygetG<br /><br />
+                                    yt-dlp Slint on Rust wrapper plus bash
+                                    script
+                                </div>
+                                <div>
+                                    <img
+                                        src="https://cdn.dawn.org.in/projects/ygetg/logo.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://code.dawn.org.in/flamboyantpenguin/hyprdot"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    hyprdot<br /><br />
+                                    My take on Hyprland rice
+                                </div>
+
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="m176-120-56-56 301-302-181-45 198-123-17-234 179 151 216-88-87 217 151 178-234-16-124 198-45-181-301 301Zm24-520-80-80 80-80 80 80-80 80Zm355 197 48-79 93 7-60-71 35-86-86 35-71-59 7 92-79 49 90 22 23 90Zm165 323-80-80 80-80 80 80-80 80ZM569-570Z"
+                                        />
+                                    </svg>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="m334-80-74-30 58-141q-106-28-172-114T80-560v-160q0-66 47-113t113-47q22 0 42 7.5t40 15.5l238 97-160 60v60l440 280 40 200h-80l-40-80H560v160h-80v-160h-80L334-80Zm66-240h353l-63-40H400q-66 0-113-47t-47-113h80q0 33 23.5 56.5T400-440h165L320-596v-124q0-33-23.5-56.5T240-800q-33 0-56.5 23.5T160-720v160q0 100 70 170t170 70ZM211.5-691.5Q200-703 200-720t11.5-28.5Q223-760 240-760t28.5 11.5Q280-737 280-720t-11.5 28.5Q257-680 240-680t-28.5-11.5ZM400-360Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://github.com/flamboyantpenguin/socketexperiment0"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    sockerexperiment0<br /><br />
+                                    Experiments with Simple Java Sockets on
+                                    Android
+                                </div>
+
+                                <div style="display: flex; flex-direction: row">
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M40-240q10-105 64-191t139-140l-77-129q-9-14-4.5-30t18.5-24q14-9 30-5t24 18l80 133q38-16 79.5-24t86.5-8q45 0 86.5 8t79.5 24l80-133q8-14 24-18t30 5q14 8 18 24t-4 30l-77 129q85 54 139 140t64 191H40Zm680.5-151.5Q722-409 711-426t-27-22q-16-5-29 4t-15 26q-2 17 9 34t27.5 22.5Q693-356 706-365t14.5-26.5ZM284-362q16-5 27-22t9.5-34.5Q319-436 306-445t-29.5-3.5Q260-443 249-426t-9 34q2 17 15 26t29 4Z"
+                                        />
+                                    </svg>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M160-240v-80h260L80-660l56-56 344 343 208-208q-4-9-6-18.5t-2-20.5q0-42 29-71t71-29q42 0 71 29t29 71q0 42-29 71t-71 29q-9 0-17.5-1.5T746-526L540-320h260v80H160Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
+                            href="https://github.com/flamboyantpenguin/shuffler"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    shuffler<br /><br />
+                                    My experiments on random string shuffling
+                                </div>
+
+                                <div>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="m131-252 165-440h79l165 440h-76l-39-112H247l-40 112h-76Zm139-176h131l-64-182h-4l-63 182Zm395 186q-51 0-81-27.5T554-342q0-44 34.5-72.5T677-443q23 0 45 4t38 11v-12q0-29-20.5-47T685-505q-23 0-42 9.5T610-468l-47-35q24-29 54.5-43t68.5-14q69 0 103 32.5t34 97.5v178h-63v-37h-4q-14 23-38 35t-53 12Zm12-54q35 0 59.5-24t24.5-56q-14-8-33.5-12.5T689-393q-32 0-50 14t-18 37q0 20 16 33t40 13Z"
+                                        />
+                                    </svg>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="44px"
+                                        viewBox="0 -960 960 960"
+                                        width="44px"
+                                        fill="currentColor"
+                                    >
+                                        <path
+                                            d="M560-160v-80h104L537-367l57-57 126 126v-102h80v240H560Zm-344 0-56-56 504-504H560v-80h240v240h-80v-104L216-160Zm151-377L160-744l56-56 207 207-56 56Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
                 </div>
             </div>
 
-
-
-        </div>
-
-        <div class="title_right">
-            <div class="profile">
-                <div class="profile-inner">
-                    <div class="profile-front">
-                        <span class="material-symbols-outlined">
-                            experiment
-                        </span>
-                    </div>
-                    <div class="profile-back">
-                        <img src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif">
+            <div class="title_right">
+                <div class="profile">
+                    <div class="profile-inner">
+                        <div class="profile-front">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                height="256px"
+                                viewBox="0 -960 960 960"
+                                width="256px"
+                                fill="currentColor"
+                            >
+                                <path
+                                    d="M200-120q-51 0-72.5-45.5T138-250l222-270v-240h-40q-17 0-28.5-11.5T280-800q0-17 11.5-28.5T320-840h320q17 0 28.5 11.5T680-800q0 17-11.5 28.5T640-760h-40v240l222 270q32 39 10.5 84.5T760-120H200Zm80-120h400L544-400H416L280-240Zm-80 40h560L520-492v-268h-80v268L200-200Zm280-280Z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="profile-back">
+                            <img
+                                src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif"
+                            />
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-    </div>
-
-    <script src="scripts/loadingScreen.js"></script>
-    <script defer src="scripts/chromeTheme.js"></script>
-
-</body>
-
+        <script src="scripts/loadingScreen.js"></script>
+        <script defer src="scripts/chromeTheme.js"></script>
+    </body>
 </html>

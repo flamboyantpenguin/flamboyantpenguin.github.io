@@ -1,9 +1,9 @@
 :root {
     --background-color: #181818;
     --secondary-background-color: #000;
-    --primary-color: #68ACAB;
-    --secondary-color: #9EA8C2;
-    --tertiary-color: #68ACAB;
+    --primary-color: #68acab;
+    --secondary-color: #9ea8c2;
+    --tertiary-color: #68acab;
     --font-color: whitesmoke;
     --yin-color: white;
     --yang-color: #000;
@@ -12,7 +12,7 @@
 }
 
 body {
-    background-image: url(../assets/wind.avif);
+    background-image: url(../assets/backgrounds/wind.avif);
     background-size: cover;
     background-position: center center;
     min-height: 100dvh;
