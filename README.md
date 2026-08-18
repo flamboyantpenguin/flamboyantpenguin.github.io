@@ -33,7 +33,7 @@ OFL of the respective fonts included in the assets directory.
 - [GitHub](https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg)
 - [noto_blob_smile](https://upload.wikimedia.org/wikipedia/commons/a/ae/Noto_Emoji_KitKat_1f60a.svg)
 
-## About
+## About 🐈‍⬛
 
 ```Txt
 Portal de flamboyantpenguin
