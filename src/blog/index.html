@@ -2,28 +2,25 @@
 
 <html>
     <head>
-        <title>Career de flamboyantpenguin</title>
+        <title>Blog de flamboyantpenguin</title>
 
         <!-- Favicon -->
-        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
         <!-- Main CSS -->
-        <link rel="stylesheet" href="css/main.css" />
+        <link rel="stylesheet" href="/css/main.css" />
 
         <!-- Theme Script -->
-        <script src="scripts/resonance.js"></script>
+        <script src="/scripts/resonance.js"></script>
 
         <!-- Meta Tags -->
         <meta charset="UTF-8" />
         <meta name="author" content="flamboyantpenguin" />
-        <meta
-            name="keywords"
-            content="Portfolio, portal, career, achievements, academics"
-        />
+        <meta name="keywords" content="Portfolio, portal, blog" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta
             name="description"
-            content="Developer, student and a curious individual. This site serves as a portal of my impact"
+            content="Blog map of blog de flamboyantpenguin"
         />
     </head>
 
@@ -35,7 +32,7 @@
                 </div>
 
                 <script defer>
-                    const texts = ["Career", "Achievements", "Academics"];
+                    const texts = ["Experiences", "Stories", "Programs"];
 
                     let i = 0;
                     const el = document.getElementById("title");
@@ -56,11 +53,14 @@
                     class="caption"
                     style="font-family: &quot;Courier Prime&quot;"
                 >
-                    Developer, Engineer and Student
+                    <a href="https://blog.flamboyantpenguin.in" target="_blank"
+                        >Blog</a
+                    >
+                    map
                 </div>
 
                 <div class="contact">
-                    <a href="index.html">
+                    <a href="/">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             height="24px"
@@ -74,7 +74,7 @@
                         </svg>
                     </a>
 
-                    <a href="projects.html">
+                    <a href="/projects">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             height="24px"
@@ -88,7 +88,7 @@
                         </svg>
                     </a>
 
-                    <a href="blog.html">
+                    <a href="/career">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             height="24px"
@@ -97,12 +97,12 @@
                             fill="currentColor"
                         >
                             <path
-                                d="m490-527 37 37 217-217-37-37-217 217ZM200-200h37l233-233-37-37-233 233v37Zm355-205L405-555l167-167-29-29-219 219-56-56 218-219q24-24 56.5-24t56.5 24l29 29 50-50q12-12 28.5-12t28.5 12l93 93q12 12 12 28.5T828-678L555-405ZM270-120H120v-150l285-285 150 150-285 285Z"
+                                d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Zm0-241Zm0 90Zm0 0Z"
                             />
                         </svg>
                     </a>
 
-                    <a href="music.html">
+                    <a href="/music">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             height="24px"
@@ -154,7 +154,7 @@
                         </svg>
                     </a>
 
-                    <a href="about.html">
+                    <a href="/about">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             height="24px"
@@ -170,100 +170,67 @@
                 </div>
 
                 <div class="y-scrollable">
-                    <div class="desc">Academics</div>
+                    <div class="screen" id="articleContainer">
+                        <div
+                            style="
+                                display: flex;
+                                flex-direction: row;
+                                justify-content: space-between;
+                            "
+                        >
+                            <a
+                                href="https://blog.flamboyantpenguin.in"
+                                target="_blank"
+                                style="width: 48%"
+                            >
+                                <div class="big-button special">
+                                    <div>Master Site</div>
+                                    <div>
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            height="24px"
+                                            viewBox="0 -960 960 960"
+                                            width="24px"
+                                            fill="currentColor"
+                                        >
+                                            <path
+                                                d="M80-480v-80h120v80H80Zm136 222-56-58 84-84 58 56-86 86Zm28-382-84-84 56-58 86 86-58 56Zm476 480L530-350l-50 150-120-400 400 120-148 52 188 188-80 80ZM400-720v-120h80v120h-80Zm236 80-58-56 86-86 56 56-84 86Z"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </a>
 
-                    <div class="screen">
-                        <div class="big-button">
-                            <div>B. Tech AI & DS</div>
-                            <div>
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    height="24px"
-                                    viewBox="0 -960 960 960"
-                                    width="24px"
-                                    fill="currentColor"
-                                >
-                                    <path
-                                        d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Zm0-241Zm0 90Zm0 0Z"
-                                    />
-                                </svg>
-                            </div>
+                            <a
+                                href="https://blog.flamboyantpenguin.in/feed.xml"
+                                target="_blank"
+                                style="width: 48%"
+                            >
+                                <div class="big-button special">
+                                    <div>RSS</div>
+                                    <div>
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            height="24px"
+                                            viewBox="0 -960 960 960"
+                                            width="24px"
+                                            fill="currentColor"
+                                        >
+                                            <path
+                                                d="M143.5-143.5Q120-167 120-200t23.5-56.5Q167-280 200-280t56.5 23.5Q280-233 280-200t-23.5 56.5Q233-120 200-120t-56.5-23.5ZM680-120q0-117-44-218.5T516-516q-76-76-177.5-120T120-680v-120q142 0 265 53t216 146q93 93 146 216t53 265H680Zm-240 0q0-67-25-124.5T346-346q-44-44-101.5-69T120-440v-120q92 0 171.5 34.5T431-431q60 60 94.5 139.5T560-120H440Z"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </a>
                         </div>
 
-                        <div class="desc">Certifications</div>
-
-                        <a
-                            href="https://www.credly.com/badges/e1d07d79-77d6-4b3c-ab77-a1ecb6a8527b/public_url"
-                            target="_blank"
+                        <div
+                            class="caption"
+                            style="font-family: &quot;Courier Prime&quot;"
                         >
-                            <div class="big-button">
-                                <div>
-                                    RHCSA<br /><br />
-                                    Red Hat Certified System Administrator
-                                </div>
-                                <div>
-                                    <span class="icon-badge"></span>
-                                </div>
-                            </div>
-                        </a>
-                        <a
-                            href="https://www.credly.com/badges/888dacd9-0951-48aa-b44e-06c7d6168579/public_url"
-                            target="_blank"
-                        >
-                            <div class="big-button">
-                                <div>
-                                    MTA 98-366<br /><br />
-                                    Microsoft Certified Technology Associate
-                                    98-366: Netwoking Fundamentals
-                                </div>
-                                <div>
-                                    <span class="icon-badge"></span>
-                                </div>
-                            </div>
-                        </a>
-                        <a
-                            href="https://www.credly.com/badges/4ef3e56d-229f-4243-98bf-37bff9d7ca8f/public_url"
-                            target="_blank"
-                        >
-                            <div class="big-button">
-                                <div>
-                                    CCST Cybersecurity<br /><br />
-                                    Cisco Certified Support Technician
-                                    (Cybersecurity)
-                                </div>
-                                <div>
-                                    <span class="icon-badge"></span>
-                                </div>
-                            </div>
-                        </a>
-                        <a
-                            href="https://www.credly.com/badges/c435e7dd-f842-499a-9922-b290893b1019/public_url"
-                            target="_blank"
-                        >
-                            <div class="big-button">
-                                <div>
-                                    AZ-900<br /><br />
-                                    Microsoft Azure Fundamentals
-                                </div>
-                                <div>
-                                    <span class="icon-badge"></span>
-                                </div>
-                            </div>
-                        </a>
-                        <a
-                            href="https://www.credly.com/badges/a5ce425b-2d83-44da-9f83-f9ec9b139225/public_url"
-                            target="_blank"
-                        >
-                            <div class="big-button">
-                                <div>
-                                    AI-900<br /><br />
-                                    Microsoft Azure AI Fundamentals
-                                </div>
-                                <div>
-                                    <span class="icon-badge"></span>
-                                </div>
-                            </div>
-                        </a>
+                            Articles
+                        </div>
                     </div>
                 </div>
             </div>
@@ -280,7 +247,7 @@
                                 fill="currentColor"
                             >
                                 <path
-                                    d="M480-120 200-272v-240L40-600l440-240 440 240v320h-80v-276l-80 44v240L480-120Zm0-332 274-148-274-148-274 148 274 148Zm0 241 200-108v-151L480-360 280-470v151l200 108Zm0-241Zm0 90Zm0 0Z"
+                                    d="m490-527 37 37 217-217-37-37-217 217ZM200-200h37l233-233-37-37-233 233v37Zm355-205L405-555l167-167-29-29-219 219-56-56 218-219q24-24 56.5-24t56.5 24l29 29 50-50q12-12 28.5-12t28.5 12l93 93q12 12 12 28.5T828-678L555-405ZM270-120H120v-150l285-285 150 150-285 285Z"
                                 />
                             </svg>
                         </div>
@@ -294,7 +261,8 @@
             </div>
         </div>
 
-        <script src="scripts/loadingScreen.js"></script>
-        <script defer src="scripts/chromeTheme.js"></script>
+        <script src="/scripts/blogMapper.js" defer></script>
+        <script src="/scripts/loadingScreen.js"></script>
+        <script defer src="/scripts/chromeTheme.js"></script>
     </body>
 </html>
