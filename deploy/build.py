@@ -23,7 +23,6 @@ IGNORABLE_NAMES = {
 
 IGNORABLE_EXTENSIONS = {
     ".md",
-    ".txt",
     ".bak",
     ".tmp",
 }
