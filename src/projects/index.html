@@ -175,6 +175,26 @@
                 <div class="y-scrollable">
                     <div class="screen">
                         <a
+                            href="https://code.dawn.org.in/flamboyantpenguin/yget"
+                            target="_blank"
+                        >
+                            <div class="big-button">
+                                <div>
+                                    yget<br /><br />
+                                    A simple yt-dlp GUI wrapper for downloading
+                                    videos on the internet as audio/video in
+                                    quality of your choice.
+                                </div>
+                                <div>
+                                    <img
+                                        src="/assets/projects/yget.svg"
+                                        width="100px"
+                                    />
+                                </div>
+                            </div>
+                        </a>
+
+                        <a
                             href="https://github.com/flamboyantpenguin/puppet"
                             target="_blank"
                         >
@@ -326,25 +346,6 @@
                         </a>
 
                         <a
-                            href="https://code.dawn.org.in/flamboyantpenguin/ygetg"
-                            target="_blank"
-                        >
-                            <div class="big-button">
-                                <div>
-                                    ygetG<br /><br />
-                                    yt-dlp Slint on Rust wrapper plus bash
-                                    script
-                                </div>
-                                <div>
-                                    <img
-                                        src="https://cdn.dawn.org.in/projects/ygetg/logo.svg"
-                                        width="100px"
-                                    />
-                                </div>
-                            </div>
-                        </a>
-
-                        <a
                             href="https://code.dawn.org.in/flamboyantpenguin/hyprdot"
                             target="_blank"
                         >
@@ -476,9 +477,9 @@
                             </svg>
                         </div>
                         <div class="profile-back">
-                            <img
-                                src="https://cdn.dawn.org.in/base/circle/bards/penguin/Profile.avif"
-                            />
+                            <svg viewBox="0 0 512.00555 512.06921">
+                                <use href="/profile.svg#main"></use>
+                            </svg>
                         </div>
                     </div>
                 </div>
@@ -489,10 +490,12 @@
         <script defer src="/scripts/chromeTheme.js"></script>
         <script defer src="/scripts/snow.js"></script>
         <script>
-            SnowTheme.config.density = 40;
-            SnowTheme.config.minDuration = 10;
-            SnowTheme.config.maxSize = 1.5;
-            SnowTheme.config.wind = 5;
+            document.addEventListener("DOMContentLoaded", () => {
+                SnowTheme.config.density = 40;
+                SnowTheme.config.minDuration = 10;
+                SnowTheme.config.maxSize = 1.5;
+                SnowTheme.config.wind = 5;
+            });
         </script>
     </body>
 </html>

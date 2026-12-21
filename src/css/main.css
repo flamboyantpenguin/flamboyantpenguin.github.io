@@ -232,7 +232,7 @@ div::-webkit-scrollbar {
     -webkit-backface-visibility: hidden;
 }
 
-.profile-front span,
+.profile-front svg,
 .profile-back span {
     font-size: 10em;
     backface-visibility: hidden;
@@ -245,15 +245,14 @@ div::-webkit-scrollbar {
 }
 
 .profile-front img,
+.profile-back svg,
+.profile-front svg,
 .profile-back img {
     width: 50%;
     margin-right: 0%;
-    border-width: 2px;
-    border-radius: 100%;
-    border-style: solid;
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
-    border-color: var(--secondary-color);
+    transform: translateZ(0);
 }
 
 .popup {
