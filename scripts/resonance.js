@@ -52,6 +52,10 @@ if (date.getDate() == "1" && date.getMonth() == "0") {
   link.rel = "stylesheet";
   link.type = "text/css";
   link.href = "/css/newyear.css";
+} else if (date.getDate() == "25" && date.getMonth() == "11") {
+  link.rel = "stylesheet";
+  link.type = "text/css";
+  link.href = "/css/christmas.css";
 } else if (
   getMoonPhase(date.getFullYear(), date.getMonth(), date.getDate()) == 4 &&
   date.getHours() > 21
