@@ -17,6 +17,7 @@ Wallpapers, icons and fonts unmentioned below belongs to the owner of this repos
 - love: [`close-up-photography-of-snow` by Egor Kamelev](https://www.pexels.com/photo/close-up-photography-of-snowflake-813872/)
 - moon: [`Immersed in the mystique of a captivating blue moon` by Aron Visuals](https://unsplash.com/photos/a-full-moon-is-seen-through-the-clouds-jJ_CskRaG3g)
 - newyear: [`Fireworks, Bright, Night image` by svetlanabar](https://pixabay.com/photos/fireworks-bright-night-celebration-5270439/)
+- christmas: [screenshot - Decoration on a building top near The Korolevskiy Theatre; modified; from Genshin Impact](https://genshin.hoyoverse.com/en/)
 
 ### Font 🅰️
 
@@ -42,6 +43,6 @@ OFL of the respective fonts included in the assets directory.
 ```Txt
 Portal de flamboyantpenguin
 
-Last Updated: 19-08-2026 | Happy Onam!
+Last Updated: 22-12-2026 | May this winter bring love!
 ペンギン
 ```

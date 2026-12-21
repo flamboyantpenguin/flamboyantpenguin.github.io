@@ -1,0 +1,20 @@
+:root {
+    --background-color: #181818;
+    --primary-color: #a3e0ff;
+    --secondary-color: #97ccf8;
+    --tertiary-color: #2863bf;
+    --yin-color: white;
+    --yang-color: #000;
+
+    --background: rgba(0, 0, 0, 0.7);
+}
+
+body {
+    background-image: url(../assets/backgrounds/christmas.avif);
+    background-size: cover;
+    background-position: center center;
+    min-height: 100dvh;
+    min-width: 100%;
+    display: flex;
+    margin: 0px;
+}
