@@ -33,6 +33,10 @@ OFL of the respective fonts included in the assets directory.
 - [GitHub](https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg)
 - [noto_blob_smile](https://upload.wikimedia.org/wikipedia/commons/a/ae/Noto_Emoji_KitKat_1f60a.svg)
 
+### Scripts ⚙️
+
+- [ddosnotification/snow-theme](https://github.com/ddosnotification/snow-theme)
+
 ## About 🐈‍⬛
 
 ```Txt
