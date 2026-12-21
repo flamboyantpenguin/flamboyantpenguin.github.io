@@ -1,2 +1,4 @@
 .htaccess
 .vscode
+.venv
+build.tar.gz
