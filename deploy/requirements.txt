@@ -1,3 +1,5 @@
 minify.html
 rcssmin
 html-classes-obfuscator
+fonttools
+brotli
